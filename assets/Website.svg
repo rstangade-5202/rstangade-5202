@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 225 93" width="225" height="93"><style>
+text{font-family:'DejaVu Sans Mono',Consolas,monospace;font-weight:bold}
+@keyframes reveal{0%,3%{opacity:.64;transform:translateY(7px)}9%,94%{opacity:1;transform:none}100%{opacity:.64}}
+@keyframes pixel{0%,30%,90%,100%{opacity:1}40%,45%{opacity:0}50%,71%{opacity:.12}78%{opacity:.8}}
+@keyframes noise{0%,38%,84%,100%{opacity:0}45%,65%{opacity:1}51%,74%{opacity:.3}}
+@keyframes blink{0%,100%{opacity:.18}50%{opacity:1}}
+@keyframes grow{0%,5%{transform:scaleY(0)}25%,96%{transform:scaleY(1)}100%{transform:scaleY(0)}}
+@keyframes fill{0%,12%{transform:scaleX(0)}50%,95%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes type{0%{opacity:0}2%,95%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.noise{display:none}}
+</style><rect x="0" y="0" width="225" height="93" fill="#0d0609" rx="21"/><text x="53" y="52" font-size="26" fill="#f32231" >◎</text><text x="83" y="50" font-size="20" fill="#fff5f3" >Website</text><rect x="84" y="62" width="7" height="4" fill="#f32231" style="animation:blink 1.6s 0s infinite"/><rect x="94" y="62" width="7" height="4" fill="#f32231" style="animation:blink 1.6s 0.12s infinite"/><rect x="104" y="62" width="7" height="4" fill="#f32231" style="animation:blink 1.6s 0.24s infinite"/><rect x="114" y="62" width="7" height="4" fill="#f32231" style="animation:blink 1.6s 0.36s infinite"/><rect x="124" y="62" width="7" height="4" fill="#f32231" style="animation:blink 1.6s 0.48s infinite"/><rect x="134" y="62" width="7" height="4" fill="#f32231" style="animation:blink 1.6s 0.6s infinite"/><rect x="144" y="62" width="7" height="4" fill="#f32231" style="animation:blink 1.6s 0.72s infinite"/></svg>

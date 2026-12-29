@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 76" width="960" height="76"><style>
+text{font-family:'DejaVu Sans Mono',Consolas,monospace;font-weight:bold}
+@keyframes reveal{0%,3%{opacity:.64;transform:translateY(7px)}9%,94%{opacity:1;transform:none}100%{opacity:.64}}
+@keyframes pixel{0%,30%,90%,100%{opacity:1}40%,45%{opacity:0}50%,71%{opacity:.12}78%{opacity:.8}}
+@keyframes noise{0%,38%,84%,100%{opacity:0}45%,65%{opacity:1}51%,74%{opacity:.3}}
+@keyframes blink{0%,100%{opacity:.18}50%{opacity:1}}
+@keyframes grow{0%,5%{transform:scaleY(0)}25%,96%{transform:scaleY(1)}100%{transform:scaleY(0)}}
+@keyframes fill{0%,12%{transform:scaleX(0)}50%,95%{transform:scaleX(1)}100%{transform:scaleX(0)}}
+@keyframes type{0%{opacity:0}2%,95%{opacity:1}100%{opacity:0}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.noise{display:none}}
+</style><rect x="0" y="0" width="960" height="76" fill="#0d0609" rx="21"/><rect x="32" y="34" width="12" height="12" fill="#f32231" /><text x="56" y="48" font-size="21" fill="#fff5f3" >projects</text><text x="182" y="47" font-size="16" fill="#c9b6b9" >gh repo list</text></svg>
