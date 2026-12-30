@@ -386,6 +386,7 @@ text{font-family:'DejaVu Sans Mono',Consolas,monospace;font-weight:bold}
 <rect x="744.4" y="100" width="12" height="12" rx="2" fill="#290c12" style=""/>
 <rect x="744.4" y="114" width="12" height="12" rx="2" fill="#290c12" style=""/>
 <rect x="744.4" y="128" width="12" height="12" rx="2" fill="#ff4756" style="animation:light 2s infinite"/>
+<rect x="744.4" y="142" width="12" height="12" rx="2" fill="#290c12" style=""/>
 <text x="791" y="48" font-size="19" fill="#f32231" text-anchor="start">10</text>
 <text x="791" y="69" font-size="13" fill="#c9b6b9" text-anchor="start">in the last year</text>
 <text x="791" y="113" font-size="19" fill="#fff5f3" text-anchor="start">1 day</text>
