@@ -14,7 +14,7 @@ I build software around questions that can be tested with data. Can an API retur
 
 ## Selected work
 
-<p align="center"><a href="https://github.com/rstangade-5202/PredCheck"><img src="assets/PredCheck.webp" width="19%" alt="PredCheck project illustration"></a> <a href="https://github.com/rstangade-5202/real-time-credit-card-fraud-detection"><img src="assets/real-time-credit-card-fraud-detection.webp" width="19%" alt="real time credit card fraud detection project illustration"></a> <a href="https://github.com/rstangade-5202/bengaluru-house-price-prediction"><img src="assets/bengaluru-house-price-prediction.webp" width="19%" alt="bengaluru house price prediction project illustration"></a> <a href="https://github.com/rstangade-5202/courier-package-tracking-system"><img src="assets/courier-package-tracking-system.webp" width="19%" alt="courier package tracking system project illustration"></a></p>
+<p align="center"><a href="https://github.com/rstangade-5202/PredCheck"><img src="assets/predcheck-profile.png" width="19%" alt="PredCheck project illustration"></a> <a href="https://github.com/rstangade-5202/real-time-credit-card-fraud-detection"><img src="assets/real-time-credit-card-fraud-detection.webp" width="19%" alt="real time credit card fraud detection project illustration"></a> <a href="https://github.com/rstangade-5202/bengaluru-house-price-prediction"><img src="assets/bengaluru-house-price-prediction.webp" width="19%" alt="bengaluru house price prediction project illustration"></a> <a href="https://github.com/rstangade-5202/courier-package-tracking-system"><img src="assets/courier-package-tracking-system.webp" width="19%" alt="courier package tracking system project illustration"></a></p>
 
 | Project | What to explore |
 | --- | --- |
