@@ -11,7 +11,7 @@ text{font-family:'DejaVu Sans Mono',Consolas,monospace;font-weight:bold}
 <rect x="549" y="34" width="12" height="12" rx="2" fill="#f32231" style=""/>
 <text x="574" y="48" font-size="21" fill="#fff5f3" text-anchor="start">languages</text>
 <text x="70" y="236" font-size="15" fill="#c9b6b9" text-anchor="middle">commits</text>
-<text x="70" y="85" font-size="20" fill="#fff5f3" text-anchor="middle">6</text>
+<text x="70" y="85" font-size="20" fill="#fff5f3" text-anchor="middle">9</text>
 <rect x="36" y="195" width="68" height="9" rx="2" fill="#ca0012" style="transform-origin:0 206px;animation:rise 9s infinite"/>
 <rect x="36" y="184" width="68" height="9" rx="2" fill="#ca0012" style="transform-origin:0 206px;animation:rise 9s infinite"/>
 <rect x="36" y="173" width="68" height="9" rx="2" fill="#ca0012" style="transform-origin:0 206px;animation:rise 9s infinite"/>
@@ -29,16 +29,14 @@ text{font-family:'DejaVu Sans Mono',Consolas,monospace;font-weight:bold}
 <text x="358" y="236" font-size="15" fill="#c9b6b9" text-anchor="middle">stars</text>
 <text x="358" y="195" font-size="20" fill="#fff5f3" text-anchor="middle">0</text>
 <text x="454" y="236" font-size="15" fill="#c9b6b9" text-anchor="middle">repos</text>
-<text x="454" y="96" font-size="20" fill="#fff5f3" text-anchor="middle">4</text>
+<text x="454" y="118" font-size="20" fill="#fff5f3" text-anchor="middle">4</text>
 <rect x="420" y="195" width="68" height="9" rx="2" fill="#ca0012" style="transform-origin:0 206px;animation:rise 9s infinite"/>
 <rect x="420" y="184" width="68" height="9" rx="2" fill="#ca0012" style="transform-origin:0 206px;animation:rise 9s infinite"/>
 <rect x="420" y="173" width="68" height="9" rx="2" fill="#ca0012" style="transform-origin:0 206px;animation:rise 9s infinite"/>
 <rect x="420" y="162" width="68" height="9" rx="2" fill="#ca0012" style="transform-origin:0 206px;animation:rise 9s infinite"/>
 <rect x="420" y="151" width="68" height="9" rx="2" fill="#ca0012" style="transform-origin:0 206px;animation:rise 9s infinite"/>
 <rect x="420" y="140" width="68" height="9" rx="2" fill="#ca0012" style="transform-origin:0 206px;animation:rise 9s infinite"/>
-<rect x="420" y="129" width="68" height="9" rx="2" fill="#ca0012" style="transform-origin:0 206px;animation:rise 9s infinite"/>
-<rect x="420" y="118" width="68" height="9" rx="2" fill="#ca0012" style="transform-origin:0 206px;animation:rise 9s infinite"/>
-<rect x="420" y="107" width="68" height="9" rx="2" fill="#ff525b" style="transform-origin:0 206px;animation:rise 9s infinite"/>
+<rect x="420" y="129" width="68" height="9" rx="2" fill="#ff525b" style="transform-origin:0 206px;animation:rise 9s infinite"/>
 <rect x="750" y="84" width="12" height="12" rx="2" fill="#e9091b" style=""/>
 <text x="772" y="96" font-size="14" fill="#fff5f3" text-anchor="start">TypeScript</text>
 <text x="935" y="96" font-size="14" fill="#c9b6b9" text-anchor="end">47%</text>
